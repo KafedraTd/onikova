@@ -1,0 +1,11 @@
+.ksy_manager/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/KSY-*/
+*.egg-info/
+.env
+.idea/
+.vscode/

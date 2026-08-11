@@ -1,0 +1,1 @@
+"""KSY Manager desktop client."""
